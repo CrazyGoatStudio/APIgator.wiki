@@ -9,6 +9,3 @@ Docker installation guide
 
 http://linoxide.com/linux-how-to/setup-dockerui-web-interface-docker/
 
-Ajenti Panel docs
-
-http://docs.ajenti.org/
